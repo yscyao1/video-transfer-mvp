@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vtmvp"
+version = "0.1.0"
+description = "自有授权视频搬运 MVP：导入、字幕翻译、上传计划（dry-run）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+vtmvp = "vtmvp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

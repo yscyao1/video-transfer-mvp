@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+demo-out/
+work/
+*.mp4
+*.mkv
+*.mov
+*.webm
+.env
+cookies/
+*cookie*.json
+*cookie*.txt
